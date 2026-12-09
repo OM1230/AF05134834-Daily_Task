@@ -1,0 +1,63 @@
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        int choice, item, total = 0;
+
+        do { 
+            System.out.println("\n Happy Resto");
+            System.out.println("1. Starter");
+            System.out.println("2. Main Course");
+            System.out.println("3. Dessert");
+            System.out.println("4. Exit");
+
+            System.out.print("Enter choice: ");
+            choice = sc.nextInt();
+
+            switch (choice) {
+
+                case 1:
+                    System.out.println("1. Paneer Tikka - 180");
+                    System.out.println("2. French Fries - 120");
+                    item = sc.nextInt();
+
+                    if (item == 1) total += 180;
+                    else if (item == 2) total += 120;
+                    else System.out.println("Invalid item");
+                    break;
+
+                case 2:
+                    System.out.println("1. Veg Biryani - 200");
+                    System.out.println("2. Dal Rice - 150");
+                    item = sc.nextInt();
+
+                    if (item == 1) total += 200;
+                    else if (item == 2) total += 150;
+                    else System.out.println("Invalid item");
+                    break;
+
+                case 3:
+                    System.out.println("1. Ice Cream - 80");
+                    System.out.println("2. Choco Lava Cake - 100");
+                    item = sc.nextInt();
+
+                    if (item == 1) total += 80;
+                    else if (item == 2) total += 100;
+                    else System.out.println("Invalid item");
+                    break;
+
+                case 4:
+                    System.out.println("Total Bill = Rs. " + total);
+                    System.out.println("Thank you for visiting!");
+                    break;
+
+                default:
+                    System.out.println("Invalid choice");
+            }
+
+        } while (choice != 4);
+    }
+}
